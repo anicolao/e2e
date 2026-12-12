@@ -131,3 +131,11 @@ Recorded 2026-11-13 from the same conversation. Applies to Firebase provisioning
 ```text
 you can enable it via the CLI
 ```
+
+## 17
+
+Recorded 2026-12-11 from the Supermega walkthrough review conversation. Shared viewer changes in [PR #1](https://github.com/anicolao/e2e/pull/1).
+
+```text
+I want to be able to review walkthroughs without downloading or running anything locally. I also never want screenshots scaled up; by default htey should always be shown at actual size, with a shrink to fit option if they require scrolling for a screen that's too small.
+```
